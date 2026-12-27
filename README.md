@@ -1,5 +1,8 @@
 # محاصيل وثروة حيوانية مصر (فاوستات) — Egypt FAOSTAT crops and livestock (HDX)
 
+![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
+
+
 تطبيق واحد، ملف HTML واحد، يعمل بلا إنترنت: كل البيانات مخزّنة داخله، والرسوم مرسومة بـ SVG مكتوب يدوياً، ومفيش أي مكتبة خارجية ولا أي طلب شبكة وقت التشغيل.
 
 A single-file offline app: every number is stored inside the file, all charts are hand-written SVG, and there is no external library and no network request at run time.
