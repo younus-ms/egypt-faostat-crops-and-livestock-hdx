@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
 
+**أسئلة يجيبها:** هل زاد إنتاج الحبوب؟ وأين تراجعت الثروة الحيوانية؟
+**Questions it answers:** Did grain output rise, and where did livestock numbers fall?
+
 
 تطبيق واحد، ملف HTML واحد، يعمل بلا إنترنت: كل البيانات مخزّنة داخله، والرسوم مرسومة بـ SVG مكتوب يدوياً، ومفيش أي مكتبة خارجية ولا أي طلب شبكة وقت التشغيل.
 
@@ -130,3 +133,19 @@ python3 prep.py      # CSV → snapshot.json
 python3 build.py     # snapshot + js + css → Egypt-FAO.html
 python3 verify.py    # 41 checks: the data and the rendered page in a real browser
 ```
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+# ثم افتح http://localhost:8000/Egypt-FAO.html في المتصفح
+```
+
+نفس الخطوات من شِل: السكربت يبدأ سيرفر محلي على المنفذ 8000 (غيّره بـ `PORT=9000 bash run.sh`).
+
+```bash
+bash run.sh
+# then open http://localhost:8000/Egypt-FAO.html in the browser
+```
+
+The same steps from a shell: the script starts a local server on port 8000 (change it with `PORT=9000 bash run.sh`).
